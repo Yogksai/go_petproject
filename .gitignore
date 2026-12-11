@@ -1,0 +1,46 @@
+# Binaries
+/main
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/bin/
+/dist/
+
+# golang-migrate binary downloaded by CI or Dockerfile
+/migrate
+/migrate.linux-amd64
+
+# Test and coverage output
+*.test
+*.out
+coverage.*
+*.coverprofile
+profile.cov
+
+# Go workspace
+go.work
+go.work.sum
+
+# Local env overrides
+.env
+.env.*
+*.local.env
+
+# Logs and temp files
+*.log
+tmp/
+*.tmp
+
+# IDE
+.idea/
+.vscode/
+.VSCodeCounter/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
